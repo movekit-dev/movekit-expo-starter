@@ -1,0 +1,31 @@
+{
+  "name": "movekit-expo-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Expo SDK 53 + React Native + expo-video starter for MoveKit's 697 3D exercise animations",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "import:sample": "npx movekit import --dir assets/movekit",
+    "sync:hosted": "npx movekit sync-hosted --dir assets/movekit",
+    "assets:manifest": "node scripts/generate-local-assets.mjs"
+  },
+  "dependencies": {
+    "expo": "~53.0.27",
+    "expo-status-bar": "~2.2.3",
+    "expo-video": "~2.2.2",
+    "movekit": "^0.2.0",
+    "react": "19.0.0",
+    "react-native": "0.79.6",
+    "react-native-safe-area-context": "5.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.0.10",
+    "typescript": "~5.8.3"
+  }
+}
