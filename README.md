@@ -1,6 +1,6 @@
 # MoveKit Expo Starter
 
-React Native and Expo SDK 53 starter app (TypeScript strict + `expo-video` + `movekit@^0.2.0`) for browsing and playing MoveKit's 697 3D exercise animations. Starts with zero API key against live watermarked evaluation previews, then upgrades to self-hosted paid clips or MoveKit Hosted streaming with a single `mode` change.
+React Native and Expo SDK 53 starter app (TypeScript strict + `expo-video` + `movekit@^0.2.0`) for browsing and playing MoveKit 3D exercise animations. Starts with zero API key against live watermarked evaluation previews, then upgrades to self-hosted paid clips or MoveKit Hosted streaming with a single `mode` change.
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=movekit-expo-starter">
