@@ -2,7 +2,7 @@
   "name": "movekit-expo-starter",
   "version": "1.0.0",
   "private": true,
-  "description": "Expo SDK 53 + React Native + expo-video starter for MoveKit's 697 3D exercise animations",
+  "description": "Expo SDK 53 + React Native + expo-video starter for MoveKit 3D exercise animations",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",

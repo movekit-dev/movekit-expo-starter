@@ -24,13 +24,13 @@ cd movekit-expo-starter && npm install
 npx expo start
 ```
 
-Scan the QR code in Expo Go or press `i` (iOS Simulator) / `a` (Android Emulator) / `w` (web). The app fetches all 697 exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
+Scan the QR code in Expo Go or press `i` (iOS Simulator) / `a` (Android Emulator) / `w` (web). The app fetches all <!-- movekit:count -->697<!-- /movekit:count --> exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
 
 ## What's included
 
 - **Modern `expo-video` playback (`src/components/ExerciseVideoCard.tsx`):** Muted, looping `VideoView` with `audioMixingMode = "mixWithOthers"` so workout music keeps playing, reduced-motion support, and exact first-frame poster overlays to avoid black frames.
-- **Decoder-safe `FlatList` (`App.tsx`):** Tracks visible cards with `onViewableItemsChanged` and mounts an active video player only for the focused card, keeping scrolling smooth across 697 exercises.
-- **Instant search and muscle filters:** Matches canonical exercise names, gym aliases (like `"Bench Press"`, `"BB Bench Press"`, `"RDL"`), and slugs, paired with scrollable chips for all 16 primary muscle groups.
+- **Decoder-safe `FlatList` (`App.tsx`):** Tracks visible cards with `onViewableItemsChanged` and mounts an active video player only for the focused card, keeping scrolling smooth across <!-- movekit:count -->697<!-- /movekit:count --> exercises.
+- **Instant search and muscle filters:** Matches canonical exercise names, gym aliases (like `"Bench Press"`, `"BB Bench Press"`, `"RDL"`), and slugs, paired with scrollable chips for all <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscle groups.
 - **Unified media resolver (`src/lib/media.ts`):** Wraps `createExerciseMediaResolver` from `movekit@0.2.0` across `"preview"`, `"local"`, and `"hosted"` modes with the built-in production guard against leaking watermarked previews.
 
 ## One-line production upgrade (`preview` -> `local` or `hosted`)

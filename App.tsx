@@ -90,7 +90,7 @@ function ExerciseBrowserScreen() {
   }, [filteredExercises, activeId]);
 
   // Mount an active expo-video player only for the primary visible row so
-  // scrolling across 697 exercises never exhausts hardware video decoders.
+  // scrolling across the full catalog never exhausts hardware video decoders.
   const viewabilityConfig = useRef({ itemVisiblePercentThreshold: 65 }).current;
   const onViewableItemsChanged = useRef(
     ({ viewableItems }: { viewableItems: ViewToken<CatalogExercise>[] }) => {
