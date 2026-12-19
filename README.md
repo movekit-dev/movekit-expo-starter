@@ -37,7 +37,7 @@ Scan the QR code in Expo Go or press `i` (iOS Simulator) / `a` (Android Emulator
 
 Every MoveKit surface shares the exact same `id` and `slug` join keys. Keep your player code unchanged and switch delivery mode in [`src/lib/media.ts`](./src/lib/media.ts).
 
-Every MoveKit pack (Starter US$199 to Complete US$399, localized by country) or single exercise (US$4.99) is a one-time purchase that includes API access for self-hosting with no monthly fee.
+Every MoveKit pack (Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> to Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete -->, localized by country) or single exercise (US$<!-- movekit:price-clip -->4.99<!-- /movekit:price-clip -->) is a one-time purchase that includes API access for self-hosting with no monthly fee.
 
 ```bash
 # Without MOVEKIT_API_KEY: pulls the 12 free unwatermarked sample clips into assets/movekit/
